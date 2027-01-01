@@ -1,3 +1,11 @@
+import schoolErpPreview from "./assets/projects/school-erp-preview.svg";
+import ulotekPreview from "./assets/projects/ulotek-preview.svg";
+import escrowPreview from "./assets/projects/rizzbase-escrow-preview.svg";
+import ijDrivesScreenshot from "./assets/projects/ij-drives-screenshot.svg";
+import athenaeumScreenshot from "./assets/projects/athenaeum-screenshot.svg";
+import axiomPreview from "./assets/projects/axiom-core-preview.svg";
+import trackSkillPreview from "./assets/projects/trackskill-preview.svg";
+
 export const CONTACT = {
   email: "gro.tec@grotec.dev",
   whatsappDisplay: "+234 708 713 8267",
@@ -58,6 +66,9 @@ export const SERVICES = [
 export const PROJECTS = [
   {
     id: "school-erp",
+    image: schoolErpPreview,
+    imageAlt: "Rendered preview of the School-erp demo dashboard with fake school data",
+    imageCaption: "Product preview · Fake demo data",
     featured: true,
     title: "School-erp",
     label: "GroTec project · Live demo with fake data",
@@ -71,6 +82,9 @@ export const PROJECTS = [
   },
   {
     id: "ulotek",
+    image: ulotekPreview,
+    imageAlt: "Rendered preview of Ulotek fee installments, parent progress and certificate verification with fake demo data",
+    imageCaption: "Product preview · Fake demo data",
     featured: true,
     title: "Ulotek",
     label: "GroTec 47 day challenge · Live demo with fake data",
@@ -84,6 +98,9 @@ export const PROJECTS = [
   },
   {
     id: "rizzbase-escrow",
+    image: escrowPreview,
+    imageAlt: "Rendered terminal preview showing Rizzbase Escrow danger bench results on fake data",
+    imageCaption: "Proof preview · Fake data",
     featured: true,
     title: "Rizzbase Escrow",
     label: "Open source · Fake and staging validation",
@@ -97,6 +114,9 @@ export const PROJECTS = [
   },
   {
     id: "ij-drives",
+    image: ijDrivesScreenshot,
+    imageAlt: "Screenshot of the IJ-Drives Nigerian transport marketplace demo",
+    imageCaption: "Project screenshot · Demo",
     featured: true,
     title: "IJ-Drives",
     label: "Transport marketplace demo",
@@ -109,6 +129,9 @@ export const PROJECTS = [
   },
   {
     id: "athenaeum-ikedi",
+    image: athenaeumScreenshot,
+    imageAlt: "Screenshot of the Athenaeum-Ikedi academic library system",
+    imageCaption: "Project screenshot",
     featured: false,
     title: "Athenaeum-Ikedi",
     label: "Academic library system",
@@ -121,6 +144,9 @@ export const PROJECTS = [
   },
   {
     id: "axiom-core",
+    image: axiomPreview,
+    imageAlt: "Rendered preview of Axiom Core state registry, API and audit workflow",
+    imageCaption: "Product preview",
     featured: false,
     title: "Axiom Core",
     label: "Engineering build · 2024",
@@ -131,6 +157,9 @@ export const PROJECTS = [
   },
   {
     id: "trackskill",
+    image: trackSkillPreview,
+    imageAlt: "Rendered preview of TrackSkill work and skill tracking board",
+    imageCaption: "Product preview",
     featured: false,
     title: "TrackSkill",
     label: "Engineering build · 2024",

@@ -19,7 +19,7 @@ Make grotec.dev standard, professional and customer ready for 2027 outreach. The
 - Community copy now says mentor, learn, challenges, demos and feedback.
 - Verified contact links: email gro.tec@grotec.dev, Instagram grotec.dev, X Grotecdev, GitHub grotec-dev, LinkedIn https://linkedin.com/company/grotec. Ikedinachi confirmed the LinkedIn link works and may resend it for final confirmation.
 - Founded year corrected to 2026 everywhere in site copy, metadata, JSON-LD foundingDate, README and this document. The earlier incorrect founded year is removed.
-- Assets taken from the repo only because Ikedinachi system is unavailable: full dark and light GroTec logos with tagline, icon, favicon and social share banner verified present and not cut. Nav and footer use the light-background full logo with contain sizing on the calm light theme. No real team photos or project screenshots exist in the repo yet, so team silhouettes and text project proof remain until approved assets are supplied.
+- Assets taken from the repo only because Ikedinachi system is unavailable: full dark and light GroTec logos with tagline, icon, favicon and social share banner verified present and not cut. Nav and footer use the light-background full logo with contain sizing on the calm light theme. Project visuals were added on 1 January 2027: real IJ-Drives and Athenaeum-Ikedi screenshots from Ikedinachi portfolio assets, plus clearly labelled rendered product previews for School-erp, Ulotek, Rizzbase Escrow, Axiom Core and TrackSkill using fake demo data and real feature names. No team photo yet, team picture will be taken soon.
 - SEO updates: customer title and description, canonical, Open Graph and Twitter copy, JSON-LD telephone and sameAs links, robots.txt, sitemap.xml and a noscript fallback with readable summary and contact links.
 - Calm professional palette after Ikedinachi feedback that colours were too much: default theme is now light, white and light grey surfaces, charcoal text, one deep indigo-navy accent in the spirit of the logo, and green reserved for WhatsApp and success states. Saturated purple and teal combinations, gradients, glow shadows and glass blur were removed from the live components. The logo itself is deep indigo, so no invented green or navy brand colour was added.
 - Accessibility and mobile: larger tap targets, visible focus states, reduced motion support, responsive project grids and floating WhatsApp button spacing on small screens.
@@ -70,13 +70,13 @@ After Save is confirmed, Rio pushes this branch only. Ikedinachi reviews, create
 
 - Tracked `.env` deletion and EmailJS rotation by the team.
 - Google Search Console sitemap submission and WhatsApp share preview check on a real phone.
-- Real project screenshots with fake or approved data.
+- Replace rendered previews with live browser screenshots when capture access and approved fake-data sessions are available.
 - Case study pages, FAQ, one page profile PDF and analytics.
 - Team section refresh with confirmed names, roles, photos and permission.
 - Product launch section after GroTec confirms product name, user, price and date.
 - One further GroTec project will be worked on after this site, then the site project list will be updated with its approved name, proof and link.
 - Final LinkedIn confirmation if Ikedinachi resends the link.
-- Real team photos and approved project screenshots when his system or team assets are available.
+- Real team photo when taken, plus approved live screenshots to replace rendered previews where useful.
 
 ## Business trust, font and main logo update
 
