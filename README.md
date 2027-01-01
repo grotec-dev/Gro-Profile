@@ -67,4 +67,4 @@ Phase 1 customer site refresh details, limits and remaining actions are in `docs
 - `src/assets/grotec-logo-light.png`: full GroTec logo with tagline for light backgrounds, used in nav and footer.
 - `src/assets/grotec-icon.png` and `public/favicon.ico`: icon assets.
 - `public/og-banner.png`: social share banner.
-- Project cards use real IJ-Drives and Athenaeum-Ikedi screenshots plus clearly labelled rendered previews for School-erp, Ulotek, Rizzbase Escrow, Axiom Core and TrackSkill with fake demo data. No real team photo yet, team picture will be taken soon.
+- Project cards use smaller balanced 16:9 pictures with capped height so text has breathing room. Real IJ-Drives and Athenaeum-Ikedi screenshots use clean crops, plus clearly labelled simpler rendered previews for School-erp, Ulotek, Rizzbase Escrow, Axiom Core and TrackSkill with fake demo data. No real team photo yet, team picture will be taken soon.
