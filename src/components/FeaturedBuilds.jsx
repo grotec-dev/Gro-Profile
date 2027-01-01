@@ -1,5 +1,5 @@
 import { SectionHeader, Btn } from "./shared";
-import { PROJECTS } from "../siteData";
+import { FEATURED_PROJECTS } from "../siteData";
 export function ProjectCard({ t, project }) {
   return <article className="project-card" style={{background:t.bg,border:`1px solid ${t.border}`,padding:"2rem",display:"flex",flexDirection:"column",gap:"1rem",minHeight:"100%"}}>
     <div><p style={{color:t.purpleText,fontFamily:"'Inter',sans-serif",fontSize:"0.75rem",fontWeight:700,letterSpacing:"0.12em",textTransform:"uppercase",margin:"0 0 0.75rem"}}>{project.label}</p>
@@ -14,8 +14,8 @@ export function ProjectCard({ t, project }) {
 export default function FeaturedBuilds({ t, setPage }) {
   return <section id="work-preview" style={{background:t.bgRaised,borderTop:`1px solid ${t.border}`,padding:"var(--fluid-section) 0"}}>
     <div style={{maxWidth:"80rem",margin:"0 auto",padding:"0 clamp(1.25rem,4vw,2.5rem)"}}>
-      <SectionHeader t={t} label="Recent work" title="Real systems, shown with honest status." subtitle="Live demos use fake data. Open source and engineering builds are labelled clearly, with limits stated before you click." />
-      <div className="project-grid">{PROJECTS.slice(0,3).map(project=><ProjectCard key={project.id} t={t} project={project} />)}</div>
+      <SectionHeader t={t} label="Recent work" title="Four featured systems, shown with honest status." subtitle="Our strongest current proof first. Live demos use fake data, open source limits are stated plainly, and the full project list is on the Portfolio page." />
+      <div className="project-grid">{FEATURED_PROJECTS.map(project=><ProjectCard key={project.id} t={t} project={project} />)}</div>
       <div style={{marginTop:"2rem"}}><Btn t={t} onClick={() => setPage("portfolio")}>See all projects</Btn></div>
     </div></section>;
 }

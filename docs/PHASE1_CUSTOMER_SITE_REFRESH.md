@@ -85,3 +85,10 @@ After Save is confirmed, Rio pushes this branch only. Ikedinachi reviews, create
 - Page balance: dark brand bands at top and bottom, calm white and light grey content sections, one indigo-navy accent, green only for WhatsApp.
 - Trust signals: clear services, testable project demos, founded 2026, Enugu base, WhatsApp and email contact, clear scope before build and support after launch. No invented testimonials, client logos, metrics or prices.
 - Mobile WhatsApp: small circular icon only on screens up to 640px, accessible label retained, safe-area bottom spacing.
+
+## Homepage featured four update
+
+- Homepage now shows exactly four featured projects: School-erp, Ulotek, Rizzbase Escrow and IJ-Drives.
+- IJ-Drives is fourth because its Nigerian transport marketplace, route comparison, wallet flow and booking journey speak to a wider business audience than the narrower academic library scope of Athenaeum-Ikedi.
+- Portfolio page keeps all seven projects, including Athenaeum-Ikedi, Axiom Core and TrackSkill.
+- Dark navbar and dark-theme main logo, Inter, calm palette and mobile WhatsApp icon-only behaviour are unchanged.

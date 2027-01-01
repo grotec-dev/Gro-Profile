@@ -58,6 +58,7 @@ export const SERVICES = [
 export const PROJECTS = [
   {
     id: "school-erp",
+    featured: true,
     title: "School-erp",
     label: "GroTec project · Live demo with fake data",
     year: "2026 to 2027",
@@ -70,6 +71,7 @@ export const PROJECTS = [
   },
   {
     id: "ulotek",
+    featured: true,
     title: "Ulotek",
     label: "GroTec 47 day challenge · Live demo with fake data",
     year: "2026 to 2027",
@@ -82,6 +84,7 @@ export const PROJECTS = [
   },
   {
     id: "rizzbase-escrow",
+    featured: true,
     title: "Rizzbase Escrow",
     label: "Open source · Fake and staging validation",
     year: "2026",
@@ -94,6 +97,7 @@ export const PROJECTS = [
   },
   {
     id: "ij-drives",
+    featured: true,
     title: "IJ-Drives",
     label: "Transport marketplace demo",
     year: "2026",
@@ -105,6 +109,7 @@ export const PROJECTS = [
   },
   {
     id: "athenaeum-ikedi",
+    featured: false,
     title: "Athenaeum-Ikedi",
     label: "Academic library system",
     year: "2026",
@@ -116,6 +121,7 @@ export const PROJECTS = [
   },
   {
     id: "axiom-core",
+    featured: false,
     title: "Axiom Core",
     label: "Engineering build · 2024",
     year: "2024",
@@ -125,6 +131,7 @@ export const PROJECTS = [
   },
   {
     id: "trackskill",
+    featured: false,
     title: "TrackSkill",
     label: "Engineering build · 2024",
     year: "2024",
@@ -133,3 +140,5 @@ export const PROJECTS = [
     proof: ["Workflow tracking", "Skill records", "Frontend and interface design"],
   },
 ];
+
+export const FEATURED_PROJECTS = PROJECTS.filter((project) => project.featured);
