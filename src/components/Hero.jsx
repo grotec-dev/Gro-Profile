@@ -1,57 +1,13 @@
-import { useState, useEffect } from "react";
-import { Label, Btn } from "./shared";
-
-/* ─── HERO ──────────────────────────────────────────────────────────────────── */
-export default function Hero({t, setPage, openContact}) {
-  const [vis,setVis] = useState(false);
-  useEffect(()=>{const id=setTimeout(()=>setVis(true),80);return()=>clearTimeout(id);},[]);
-
-  const fade = (delay, y=14) => ({
-    opacity: vis ? 1 : 0,
-    transform: vis ? `translateY(0px)` : `translateY(${y}px)`,
-    transition: `opacity 0.75s ${delay}s var(--ease-antigravity), transform 0.75s ${delay}s var(--ease-antigravity)`,
-  });
-
-  return (
-    <section id="hero" style={{minHeight:"92vh",display:"flex",flexDirection:"column",justifyContent:"center",background:t.bg,padding:"clamp(5rem,12vw,9rem) 0 clamp(3rem,6vw,5rem)",position:"relative",overflow:"hidden"}}>
-
-      <div style={{maxWidth:"80rem",margin:"0 auto",padding:"0 clamp(1.25rem, 4vw, 2.5rem)",width:"100%",position:"relative",zIndex:2}}>
-        <div style={{...fade(0.05),marginBottom:"clamp(1.5rem, 3vw, 2.25rem)"}}>
-          <Label t={t}>Enugu · Nigeria · Africa & Beyond</Label>
-        </div>
-
-        <div style={{...fade(0.14),marginBottom:0,maxWidth:"52rem"}}>
-          <h1 style={{fontFamily:"'Sora',sans-serif",fontSize:"var(--fluid-h1)",fontWeight:600,lineHeight:1.08,letterSpacing:"-0.02em",color:t.text,margin:0}}>
-            We design and build digital products, web systems, and mobile experiences for growing businesses.
-          </h1>
-        </div>
-
-        <div style={{...fade(0.22),marginTop:"clamp(1.5rem,3vw,2rem)",marginBottom:"clamp(2.5rem,4.5vw,3.5rem)",maxWidth:"36rem"}}>
-          <p style={{fontFamily:"'Inter',sans-serif",fontSize:"1.0625rem",color:t.textSub,lineHeight:1.65,margin:0}}>
-            GroTec is a multidisciplinary engineering studio. We handle strategy, brand systems, and production-grade software — under one roof, since 2023.
-          </p>
-        </div>
-
-        <div style={{...fade(0.30),display:"flex",gap:"0.75rem",flexWrap:"wrap",alignItems:"center",marginBottom:"clamp(3.5rem,6vw,5.5rem)"}}>
-          <Btn t={t} primary onClick={() => openContact(true)}>
-            Book a Call
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </Btn>
-
-          <Btn t={t} onClick={() => setPage("portfolio")}>
-            View Work
-          </Btn>
-        </div>
-
-        <div className="mini-stats-grid" style={{...fade(0.36)}}>
-          {[["2023","Founded"],["8","Core Services"],["5","Engineers"],["2","Own Products"]].map(([n,l],i)=>(
-            <div key={i} style={{padding:"1.5rem 1rem", background: t.bg}}>
-              <div style={{fontFamily:"'Sora',sans-serif",fontSize:"var(--fluid-stat)",fontWeight:600,color:t.text,letterSpacing:"-0.01em",lineHeight:1}}>{n}</div>
-              <div style={{fontSize:"var(--fluid-label)",color:t.textDim,marginTop:"0.375rem",letterSpacing:"0.08em",textTransform:"uppercase",fontFamily:"'Inter',sans-serif"}}>{l}</div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
+import { Btn } from "./shared";
+import { CONTACT } from "../siteData";
+export default function Hero({ t, setPage }) {
+  return <section id="hero" style={{minHeight:"92vh",display:"flex",flexDirection:"column",justifyContent:"center",background:"#101418",padding:"clamp(6rem,12vw,9rem) 0 clamp(3rem,6vw,5rem)"}}>
+    <div style={{maxWidth:"80rem",margin:"0 auto",padding:"0 clamp(1.25rem,4vw,2.5rem)",width:"100%"}}>
+      <p style={{fontFamily:"'Inter',sans-serif",fontSize:"0.8125rem",fontWeight:700,letterSpacing:"0.12em",textTransform:"uppercase",color:"#B9C0EA",margin:"0 0 1.25rem"}}>Enugu, Nigeria · Building for businesses and schools</p>
+      <h1 style={{fontFamily:"'Inter',sans-serif",fontSize:"var(--fluid-h1)",fontWeight:600,lineHeight:1.08,letterSpacing:"-0.02em",color:"#FFFFFF",margin:0,maxWidth:"58rem"}}>We build websites and software that help your organisation get customers, manage work, and earn trust.</h1>
+      <p style={{fontFamily:"'Inter',sans-serif",fontSize:"1.0625rem",color:"#C3CAD3",lineHeight:1.7,margin:"1.75rem 0 2.5rem",maxWidth:"40rem"}}>GroTec designs, builds and supports websites, web and mobile apps, and custom business and school systems for Nigerian teams that want less manual work and clearer records.</p>
+      <div style={{display:"flex",gap:"0.75rem",flexWrap:"wrap",marginBottom:"3.5rem"}}><Btn t={t} primary href={CONTACT.whatsappUrl}>Chat on WhatsApp</Btn><Btn t={t} dark onClick={() => setPage("portfolio")}>See our work</Btn></div>
+      <div className="proof-strip" aria-label="GroTec focus areas">{["Business websites","Custom business systems","School software","Web and mobile apps"].map(item=><div key={item} style={{padding:"1.25rem 1rem",background:"#181C21",color:"#FFFFFF",fontFamily:"'Inter',sans-serif",fontWeight:600}}>{item}</div>)}</div>
+      <p style={{color:"#C3CAD3",fontFamily:"'Inter',sans-serif",lineHeight:1.6,marginTop:"1.25rem"}}>Founded in 2026. Based in Enugu, working with clients and community builders across Nigeria. Clear scope before we build, live demos you can test, and support after launch.</p>
+    </div></section>;
 }

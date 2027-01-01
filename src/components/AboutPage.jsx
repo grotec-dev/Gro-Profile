@@ -54,7 +54,7 @@ const communityChannels = [
     name: "Telegram Channel",
     actionText: "Join Telegram Channel",
     url: "https://t.me/+wheeMpmqZ1RlOTA0",
-    description: "For instant engineering updates and network announcements.",
+    description: "For announcements, opportunities and community updates.",
     shapeClass: "rounded-br-[60px]",
     aria: "Join our community on Telegram"
   },
@@ -136,22 +136,22 @@ const BentoMemberCard = ({ m, index, t }) => {
         transition: "all 0.3s cubic-bezier(0.16, 1, 0.3, 1)",
         display: "flex",
         flexDirection: "column",
-        transform: h ? "scale(1.02)" : "scale(1)",
-        boxShadow: h ? "0 12px 36px rgba(111, 91, 234, 0.08)" : "none",
+        transform: "none",
+        boxShadow: h ? "0 0.75rem 2rem rgba(16,20,24,0.08)" : "none",
         cursor: "default"
       }}
     >
       {/* Top half: silhouette avatar */}
-      <div style={{ 
-        height: "13rem", 
-        display: "flex", 
-        alignItems: "center", 
-        justifyContent: "center", 
+      <div style={{
+        height: "13rem",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
         background: t.bg,
         borderBottom: `1px solid ${t.border}`,
         padding: "1.5rem"
       }}>
-        <div 
+        <div
           style={{
             width: "8rem",
             height: "8rem",
@@ -165,15 +165,15 @@ const BentoMemberCard = ({ m, index, t }) => {
             transform: h ? "scale(1.03)" : "scale(1)",
           }}
         >
-          <Silhouette variant={m.silhouette} color={h ? t.purple : t.accent} />
+          <Silhouette variant={m.silhouette} color={t.textDim} />
         </div>
       </div>
 
       {/* Card text content */}
       <div style={{ padding: "2rem 1.5rem", flex: 1, display: "flex", flexDirection: "column", justifyContent: "space-between", transform: h ? "translateY(-2px)" : "translateY(0)", transition: "transform 0.3s ease" }}>
         <div>
-          <div style={{ fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", color: t.purple, fontFamily: "'Inter',sans-serif", marginBottom: "0.5em" }}>{m.role}</div>
-          <h3 style={{ fontFamily: "'Sora',sans-serif", fontSize: "1.125rem", fontWeight: 700, color: t.text, marginBottom: "0.5em", letterSpacing: "-0.02em", margin: "0 0 0.5em 0" }}>{m.name}</h3>
+          <div style={{ fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", color: t.purpleText, fontFamily: "'Inter',sans-serif", marginBottom: "0.5em" }}>{m.role}</div>
+          <h3 style={{ fontFamily: "'Inter',sans-serif", fontSize: "1.125rem", fontWeight: 700, color: t.text, marginBottom: "0.5em", letterSpacing: "-0.02em", margin: "0 0 0.5em 0" }}>{m.name}</h3>
           <p style={{ fontSize: "0.875rem", color: t.textSub, lineHeight: 1.74, fontFamily: "'Inter',sans-serif", margin: 0 }}>{m.bio}</p>
         </div>
       </div>
@@ -186,17 +186,17 @@ export default function AboutPage({ t }) {
 
   return (
     <main id="main-content" style={{ background: t.bg, color: t.text, minHeight: "100vh" }}>
-      
+
       {/* SECTION 1: The Inception Header */}
       <section id="about-intro" style={{ padding: "clamp(6rem, 10vw, 8rem) 0 4rem 0" }}>
         <div style={{ maxWidth: "80rem", margin: "0 auto", padding: "0 clamp(1.25rem, 4vw, 2.5rem)" }}>
           <div style={{ maxWidth: "48rem" }}>
             <Label t={t}>Our Company</Label>
-            <h1 style={{ fontFamily: "'Sora', sans-serif", fontSize: "clamp(2.25rem, 4.5vw, 3.5rem)", fontWeight: 600, lineHeight: 1.05, letterSpacing: "-0.02em", color: t.text, margin: "1.5rem 0" }}>
-              Built for system performance.
+            <h1 style={{ fontFamily: "'Inter', sans-serif", fontSize: "clamp(2.25rem, 4.5vw, 3.5rem)", fontWeight: 600, lineHeight: 1.05, letterSpacing: "-0.02em", color: t.text, margin: "1.5rem 0" }}>
+              Built around real problems.
             </h1>
             <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "1.125rem", color: t.textSub, lineHeight: 1.8, margin: 0 }}>
-              GroTec started in 2023 with a clear mission: to build robust, custom web platforms, native mobile applications, and highly secure digital infrastructure for African enterprises. We remove the noise, focus on deep engineering, and scale businesses with clean code.
+              GroTec, founded in 2026, is an Enugu-based technology agency and engineering studio. We build websites, web and mobile apps, and custom business and school systems that help organisations get customers, manage work and earn trust.
             </p>
           </div>
         </div>
@@ -206,8 +206,8 @@ export default function AboutPage({ t }) {
       <section id="about-team" style={{ padding: "4rem 0", borderTop: `1px solid ${t.border}` }}>
         <div style={{ maxWidth: "80rem", margin: "0 auto", padding: "0 clamp(1.25rem, 4vw, 2.5rem)" }}>
           <div style={{ marginBottom: "3.5rem" }}>
-            <span style={{ fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", color: t.purple, fontFamily: "'Inter',sans-serif" }}>Leadership</span>
-            <h2 style={{ fontFamily: "'Sora', sans-serif", fontSize: "2rem", fontWeight: 600, letterSpacing: "-0.01em", color: t.text, marginTop: "0.5rem", marginBottom: "0" }}>
+            <span style={{ fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", color: t.purpleText, fontFamily: "'Inter',sans-serif" }}>Leadership</span>
+            <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: "2rem", fontWeight: 600, letterSpacing: "-0.01em", color: t.text, marginTop: "0.5rem", marginBottom: "0" }}>
               The minds behind GroTec
             </h2>
           </div>
@@ -224,12 +224,12 @@ export default function AboutPage({ t }) {
       <section id="about-advantage" style={{ padding: "6rem 0", borderTop: `1px solid ${t.border}` }}>
         <div style={{ maxWidth: "80rem", margin: "0 auto", padding: "0 clamp(1.25rem, 4vw, 2.5rem)" }}>
           <div style={{ maxWidth: "48rem" }}>
-            <span style={{ fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", color: t.purple, fontFamily: "'Inter',sans-serif" }}>Advantage</span>
-            <h2 style={{ fontFamily: "'Sora', sans-serif", fontSize: "clamp(2rem, 4vw, 3rem)", fontWeight: 600, letterSpacing: "-0.02em", color: t.text, marginTop: "0.5rem", marginBottom: "1.5rem" }}>
-              Our unfair advantage is our people.
+            <span style={{ fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", color: t.purpleText, fontFamily: "'Inter',sans-serif" }}>Advantage</span>
+            <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: "clamp(2rem, 4vw, 3rem)", fontWeight: 600, letterSpacing: "-0.02em", color: t.text, marginTop: "0.5rem", marginBottom: "1.5rem" }}>
+              Our community keeps us learning.
             </h2>
             <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "1.125rem", color: t.textSub, lineHeight: 1.8, margin: 0 }}>
-              We don't operate in a vacuum. GroTec sits at the center of a thriving tech ecosystem. By running active developer networks, deep-dive DevTalks, and local tech seminars, we maintain direct access to a vetted talent pipeline. When your project demands massive scale, we activate our community network to deploy additional engineered hands instantly.
+              GroTec Community is where builders mentor, learn from each other, join challenges, show demos and give feedback. That learning culture shapes how we build for clients: clear scope, honest status and steady improvement.
             </p>
           </div>
         </div>
@@ -256,12 +256,12 @@ export default function AboutPage({ t }) {
                     flexDirection: "column",
                     justifyContent: "space-between",
                     padding: "2.5rem 2.25rem",
-                    background: t.bg,
+                    background: t.bgRaised,
                     border: `1px solid ${isHovered ? t.borderHov : t.border}`,
                     textDecoration: "none",
                     transition: "all 0.3s cubic-bezier(0.16, 1, 0.3, 1)",
-                    transform: isHovered ? "scale(1.02) translateY(-2px)" : "scale(1) translateY(0)",
-                    boxShadow: isHovered ? "0 10px 30px rgba(0, 0, 0, 0.4)" : "none",
+                    transform: "none",
+                    boxShadow: isHovered ? "0 0.75rem 2rem rgba(16,20,24,0.08)" : "none",
                     cursor: "pointer",
                     overflow: "hidden"
                   }}
@@ -272,7 +272,7 @@ export default function AboutPage({ t }) {
                       fontWeight: 700,
                       letterSpacing: "0.18em",
                       textTransform: "uppercase",
-                      color: t.purple,
+                      color: t.purpleText,
                       fontFamily: "'Inter',sans-serif",
                       marginBottom: "1rem"
                     }}>
@@ -288,7 +288,7 @@ export default function AboutPage({ t }) {
                       {channel.description}
                     </p>
                   </div>
-                  
+
                   <div style={{
                     display: "inline-flex",
                     alignItems: "center",

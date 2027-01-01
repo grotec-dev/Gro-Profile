@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -7,7 +7,7 @@
 }
 
 :root {
-  /* Fluid Typography — scales smoothly without breakpoints */
+  /* Fluid Typography - scales smoothly without breakpoints */
   --fluid-h1:     clamp(2rem, 5vw, 4.25rem);
   --fluid-h2:     clamp(1.75rem, 3.5vw, 2.75rem);
   --fluid-h3:     clamp(1.1rem, 2vw, 1.4rem);
@@ -42,17 +42,17 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #0D0D12;
-  color: #A5A5B3;
+  background-color: #FFFFFF;
+  color: #4B5563;
   font-family: 'Inter', sans-serif;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Sora', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 600;
   letter-spacing: -0.01em;
   text-transform: none;
-  color: #F7F7FA;
+  color: #101418;
 }
 
 body p, body a, body button, body li, body span, body input, body textarea {
@@ -69,7 +69,7 @@ textarea::-webkit-scrollbar {
 }
 
 ::selection {
-  background: rgba(111, 91, 234, 0.28);
+  background: rgba(59,63,143,0.16);
 }
 
 /* ─── ANIMATION SPINNER ─────────────────────────────────────────────── */
@@ -201,7 +201,7 @@ textarea::-webkit-scrollbar {
   margin-bottom: 0.3em;
 }
 .work-row-title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(0.9375rem, 2vw, 1.25rem);
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -388,7 +388,7 @@ textarea::-webkit-scrollbar {
 
 /* ─── GENERAL RESPONSIVE BREAKPOINTS ────────────────────────────────── */
 .gt-footer-links {
-  display: contents; 
+  display: contents;
 }
 
 @media (max-width: 60rem) {
@@ -416,7 +416,7 @@ textarea::-webkit-scrollbar {
 
 /* ─── FOCUS ACCESSIBLE RING ────────────────────────────────────────── */
 :focus-visible {
-  outline: 2px solid var(--theme-purple, #6b5ce7) !important;
+  outline: 2px solid var(--theme-purple, #3B3F8F) !important;
   outline-offset: 3px !important;
 }
 
@@ -426,7 +426,7 @@ input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 [role="button"]:focus-visible {
-  outline: 2px solid var(--theme-purple, #6b5ce7) !important;
+  outline: 2px solid var(--theme-purple, #3B3F8F) !important;
   outline-offset: 3px !important;
 }
 
@@ -594,11 +594,11 @@ textarea:focus-visible,
 
 /* ─── ZINC BORDERS & ASPECT RATIO FOR TEAM IMAGES ─────────────────── */
 .border-zinc-80px {
-  border: 1px solid #27272a !important;
+  border: 1px solid #E3E6EA !important;
 }
 
 .border-zinc-800 {
-  border: 1px solid #27272a !important;
+  border: 1px solid #E3E6EA !important;
 }
 
 .aspect-square {
@@ -619,7 +619,7 @@ textarea:focus-visible,
   border-bottom-right-radius: 40px;
 }
 
-/* ─── CLASH/SYNE EDITORIAL TYPOGRAPHY & SPACING ─────────────────── */
+/* ─── PROFESSIONAL BUSINESS TYPOGRAPHY & SPACING ─────────────────── */
 .tracking-wide {
   letter-spacing: 0.06em !important;
 }
@@ -635,3 +635,18 @@ textarea:focus-visible,
 .rounded-br-\[100px\] {
   border-bottom-right-radius: 100px;
 }
+
+.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr));gap:1.25rem}
+.proof-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr));gap:1px;background:var(--theme-border);border:1px solid var(--theme-border)}
+.whatsapp-float{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:300;background:#147A4D;color:#fff;text-decoration:none;font-family:'Inter',sans-serif;font-weight:700;padding:0.75rem 1rem;border-radius:999px;box-shadow:0 0.5rem 1.25rem rgba(16,20,24,0.18);min-height:2.75rem;display:inline-flex;align-items:center;justify-content:center;gap:0.5rem}
+.whatsapp-float__icon{width:1.35rem;height:1.35rem;flex:0 0 auto}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #3B3F8F;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important;transition-duration:0.01ms !important}.scroll-fade{opacity:1;transform:none}}
+@media (max-width:640px){.whatsapp-float{right:0.75rem;bottom:calc(0.75rem + env(safe-area-inset-bottom));width:2.75rem;height:2.75rem;min-height:2.75rem;padding:0;border-radius:50%}.whatsapp-float__label{display:none}.whatsapp-float__icon{width:1.45rem;height:1.45rem}body{padding-bottom:calc(4rem + env(safe-area-inset-bottom))}}
+
+/* Calm professional finish: soft card corners, no glow. */
+.project-grid > article{border-radius:1rem}
+.proof-strip{border-radius:1rem;overflow:hidden}
+.bento-card{box-shadow:none}
+.bento-card:hover{transform:none;box-shadow:0 0.75rem 2rem rgba(16,20,24,0.08)}
+.ecosystem-card{border-radius:1rem !important}

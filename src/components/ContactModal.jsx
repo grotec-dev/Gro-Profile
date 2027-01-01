@@ -16,7 +16,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
   const [submitted, setSubmitted] = useState(false);
   const [focusedField, setFocusedField] = useState(null);
   const [sending, setSending] = useState(false);
-  
+
   const [touched, setTouched] = useState({});
   const [formError, setFormError] = useState(null);
 
@@ -68,12 +68,12 @@ export default function ContactModal({ t, open, onClose, initialState }) {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setTouched({ name: true, email: true, company: true, description: true });
-    
+
     if (!name.trim() || !email.trim() || !company.trim() || !description.trim()) {
       setFormError("Please fill in all required fields to continue.");
       return;
     }
-    
+
     setFormError(null);
     setSending(true);
 
@@ -105,7 +105,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
     }
   };
 
-  const budgetOptions = currency === "USD" 
+  const budgetOptions = currency === "USD"
     ? ["< $10k", "$10k - $25k", "$25k - $50k", "$50k - $100k", "$100k+"]
     : ["Under ₦5M", "₦5M – ₦20M", "₦20M – ₦50M", "₦50M – ₦100M", "₦100M+"];
 
@@ -116,7 +116,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
   };
 
   const getInputBorder = (field, val) => {
-    if (touched[field] && validateField(field, val)) return "#EF4444";
+    if (touched[field] && validateField(field, val)) return "#B42318";
     return focusedField === field ? t.purple : t.border;
   };
 
@@ -139,19 +139,19 @@ export default function ContactModal({ t, open, onClose, initialState }) {
     <div className="gt-modal-backdrop" style={{
       visibility: open ? "visible" : "hidden", pointerEvents: open ? "all" : "none", opacity: open ? 1 : 0
     }} onClick={handleClose}>
-      
+
       <div className="gt-modal-panel" style={{
         background: t.bgRaised, borderColor: t.border,
         transform: open ? "scale(1) translateY(0)" : "scale(0.96) translateY(1rem)",
       }} onClick={e => e.stopPropagation()}>
-        
+
         <button onClick={handleClose} disabled={sending} className="gt-modal-close" aria-label="Close form dialog" style={{ color: t.textSub }}>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
           </svg>
         </button>
 
-        <h2 style={{ fontFamily: "'Sora', sans-serif", fontSize: "1.5rem", fontWeight: 700, color: t.text, margin: "0 0 2rem 0", letterSpacing: "-0.02em" }}>
+        <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: "1.5rem", fontWeight: 700, color: t.text, margin: "0 0 2rem 0", letterSpacing: "-0.02em" }}>
           {submitted ? "Project Initiated" : "Start a Project"}
         </h2>
 
@@ -160,11 +160,11 @@ export default function ContactModal({ t, open, onClose, initialState }) {
             <div style={{ width: "4rem", height: "4rem", borderRadius: "50%", background: t.tealDim, display: "flex", alignItems: "center", justifyContent: "center", color: t.teal, marginBottom: "1.5rem" }}>
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
             </div>
-            <h2 style={{ fontFamily: "'Sora', sans-serif", fontSize: "1.5rem", fontWeight: 700, color: t.text, marginBottom: "0.75rem", letterSpacing: "-0.01em" }}>
+            <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: "1.5rem", fontWeight: 700, color: t.text, marginBottom: "0.75rem", letterSpacing: "-0.01em" }}>
               Submission Successful
             </h2>
             <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "1rem", color: t.textSub, lineHeight: 1.6, maxWidth: "20rem", margin: 0 }}>
-              Thank you for reaching out. Our team will review your project and reply within 24 hours.
+              Thank you for reaching out. Our team will review your project and reply.
             </p>
             <div style={{ marginTop: "2rem" }}>
               <Btn t={t} onClick={handleClose} primary>Return to Site</Btn>
@@ -173,7 +173,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
         ) : (
           <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
             {formError && (
-              <div style={{ padding: "1rem", background: "rgba(239, 68, 68, 0.1)", border: "1px solid rgba(239, 68, 68, 0.3)", color: "#EF4444", fontSize: "0.8125rem", fontFamily: "'Inter', sans-serif" }}>
+              <div style={{ padding: "1rem", background: "rgba(180,35,24,0.06)", border: "1px solid rgba(180,35,24,0.28)", color: "#B42318", fontSize: "0.8125rem", fontFamily: "'Inter', sans-serif" }}>
                 {formError}
               </div>
             )}
@@ -181,7 +181,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
             <div>
               <label style={labelStyle}>
                 <span>Full Name <span style={{color: t.purple}}>*</span></span>
-                {touched.name && validateField('name', name) && <span style={{color: "#EF4444", textTransform: "none", fontWeight: 500}}>{validateField('name', name)}</span>}
+                {touched.name && validateField('name', name) && <span style={{color: "#B42318", textTransform: "none", fontWeight: 500}}>{validateField('name', name)}</span>}
               </label>
               <input type="text" value={name} disabled={sending} onChange={(e) => setName(e.target.value)} onFocus={() => setFocusedField("name")} onBlur={() => handleBlur("name")} style={{ ...inputStyle("name", name), opacity: sending ? 0.6 : 1 }} placeholder="Enter your name" />
             </div>
@@ -189,7 +189,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
             <div>
               <label style={labelStyle}>
                 <span>Email Address <span style={{color: t.purple}}>*</span></span>
-                {touched.email && validateField('email', email) && <span style={{color: "#EF4444", textTransform: "none", fontWeight: 500}}>{validateField('email', email)}</span>}
+                {touched.email && validateField('email', email) && <span style={{color: "#B42318", textTransform: "none", fontWeight: 500}}>{validateField('email', email)}</span>}
               </label>
               <input type="email" value={email} disabled={sending} onChange={(e) => setEmail(e.target.value)} onFocus={() => setFocusedField("email")} onBlur={() => handleBlur("email")} style={{ ...inputStyle("email", email), opacity: sending ? 0.6 : 1 }} placeholder="name@company.com" />
             </div>
@@ -198,7 +198,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
               <div>
                 <label style={labelStyle}>
                   <span>Company <span style={{color: t.purple}}>*</span></span>
-                  {touched.company && validateField('company', company) && <span style={{color: "#EF4444", textTransform: "none", fontWeight: 500}}>{validateField('company', company)}</span>}
+                  {touched.company && validateField('company', company) && <span style={{color: "#B42318", textTransform: "none", fontWeight: 500}}>{validateField('company', company)}</span>}
                 </label>
                 <input type="text" value={company} disabled={sending} onChange={(e) => setCompany(e.target.value)} onFocus={() => setFocusedField("company")} onBlur={() => handleBlur("company")} style={{ ...inputStyle("company", company), opacity: sending ? 0.6 : 1 }} placeholder="Company name" />
               </div>
@@ -217,7 +217,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
                 <option value="Security & Infrastructure">Security & Infrastructure</option>
                 <option value="AI Business Automation">AI Business Automation</option>
                 <option value="Consultative Discovery">Consultative Discovery</option>
-                <option value="Community Event — DevTalks Registration">Community Event — DevTalks</option>
+                <option value="Community Event - DevTalks Registration">Community Event - DevTalks</option>
                 <option value="Other">Other Services</option>
               </select>
             </div>
@@ -248,7 +248,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
             <div>
               <label style={labelStyle}>
                 <span>Project Description <span style={{color: t.purple}}>*</span></span>
-                {touched.description && validateField('description', description) && <span style={{color: "#EF4444", textTransform: "none", fontWeight: 500}}>{validateField('description', description)}</span>}
+                {touched.description && validateField('description', description) && <span style={{color: "#B42318", textTransform: "none", fontWeight: 500}}>{validateField('description', description)}</span>}
               </label>
               <textarea rows="4" value={description} disabled={sending} onChange={(e) => setDescription(e.target.value)} onFocus={() => setFocusedField("description")} onBlur={() => handleBlur("description")} style={{ ...inputStyle("description", description), resize: "vertical", minHeight: "6.25rem", opacity: sending ? 0.6 : 1 }} placeholder="Tell us what you want to build..." />
             </div>
