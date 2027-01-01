@@ -67,4 +67,4 @@ Phase 1 customer site refresh details, limits and remaining actions are in `docs
 - `src/assets/grotec-logo-light.png`: full GroTec logo with tagline for light backgrounds, used in nav and footer.
 - `src/assets/grotec-icon.png` and `public/favicon.ico`: icon assets.
 - `public/og-banner.png`: social share banner.
-- No real team photos or project screenshots are in the repo yet. Team cards use silhouette graphics, and project cards use text proof until approved screenshots are added.
+- Project cards use real IJ-Drives and Athenaeum-Ikedi screenshots plus clearly labelled rendered previews for School-erp, Ulotek, Rizzbase Escrow, Axiom Core and TrackSkill with fake demo data. No real team photo yet, team picture will be taken soon.
