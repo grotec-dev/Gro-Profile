@@ -1,5 +1,5 @@
 import { SectionHeader, Btn } from "./shared";
-import logoLight from "../assets/grotec-logo-light.png";
+import logoDark from "../assets/grotec-logo-dark.png";
 import { CONTACT, SERVICES, PROJECTS } from "../siteData";
 
 export function CTABanner({ t }) {
@@ -13,21 +13,21 @@ export function CTABanner({ t }) {
     </div></section>;
 }
 
-function FooterLink({ t, label, href, onClick }) {
+function FooterLink({ label, href, onClick }) {
   const external = href.startsWith("http");
-  return <a href={href} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} onClick={onClick} style={{color:t.textSub,textDecoration:"none",fontFamily:"'Inter',sans-serif",fontSize:"0.9375rem",lineHeight:1.6}}>{label}</a>;
+  return <a href={href} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} onClick={onClick} style={{color:"#C3CAD3",textDecoration:"none",fontFamily:"'Inter',sans-serif",fontSize:"0.9375rem",lineHeight:1.6}}>{label}</a>;
 }
 
 export function Footer({ t, setPage }) {
-  const heading = {fontSize:"0.75rem",fontWeight:700,color:t.text,fontFamily:"'Sora',sans-serif",textTransform:"uppercase",letterSpacing:"0.14em",margin:0};
+  const heading = {fontSize:"0.75rem",fontWeight:700,color:"#FFFFFF",fontFamily:"'Inter',sans-serif",textTransform:"uppercase",letterSpacing:"0.14em",margin:0};
   const col = {display:"flex",flexDirection:"column",gap:"0.75rem"};
   const go = (page) => (event) => { event.preventDefault(); setPage(page); };
-  return <footer role="contentinfo" style={{background:t.bgRaised,borderTop:`1px solid ${t.border}`}}>
+  return <footer role="contentinfo" style={{background:"#101418",borderTop:"1px solid #232A32"}}>
     <div style={{maxWidth:"80rem",margin:"0 auto",padding:"clamp(4rem,8vw,6rem) clamp(1.25rem,4vw,2.5rem) 3rem"}}>
       <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(15rem,100%),1fr))",gap:"3rem"}}>
         <div style={col}>
-          <a href="#home" onClick={go("home")} aria-label="GroTec home"><img src={logoLight} alt="GroTec, Grow Build Together" loading="lazy" width="968" height="258" style={{height:"2rem",width:"auto",maxWidth:"10rem",objectFit:"contain",display:"block"}} /></a>
-          <p style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.7,margin:0}}>Founded in 2026. Websites, business systems and school software from Enugu, Nigeria.</p>
+          <a href="#home" onClick={go("home")} aria-label="GroTec home"><img src={logoDark} alt="GroTec, Grow Build Together" loading="lazy" width="968" height="258" style={{height:"2rem",width:"auto",maxWidth:"10rem",objectFit:"contain",display:"block"}} /></a>
+          <p style={{color:"#C3CAD3",fontFamily:"'Inter',sans-serif",lineHeight:1.7,margin:0}}>Founded in 2026. Websites, business systems and school software from Enugu, Nigeria.</p>
           <FooterLink t={t} label={`WhatsApp ${CONTACT.whatsappDisplay}`} href={CONTACT.whatsappUrl} />
           <FooterLink t={t} label={CONTACT.email} href={`mailto:${CONTACT.email}`} />
         </div>
@@ -42,7 +42,7 @@ export function Footer({ t, setPage }) {
           <FooterLink t={t} label="Privacy" href="#privacy" onClick={go("privacy")} />
         </nav>
       </div>
-      <div style={{borderTop:`1px solid ${t.border}`,marginTop:"3rem",paddingTop:"2rem",display:"flex",justifyContent:"space-between",flexWrap:"wrap",gap:"1rem",color:t.textSub,fontFamily:"'Inter',sans-serif",fontSize:"0.875rem"}}>
+      <div style={{borderTop:"1px solid #232A32",marginTop:"3rem",paddingTop:"2rem",display:"flex",justifyContent:"space-between",flexWrap:"wrap",gap:"1rem",color:"#9AA4B1",fontFamily:"'Inter',sans-serif",fontSize:"0.875rem"}}>
         <span>© 2027 GroTec. All rights reserved.</span><span>Enugu, Nigeria · Meetings by appointment</span>
       </div>
     </div></footer>;

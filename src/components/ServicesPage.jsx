@@ -2,7 +2,7 @@ import { SectionHeader, Btn } from "./shared";
 import { SERVICES, whatsappFor } from "../siteData";
 export function ServiceCard({ t, service }) {
   return <article style={{background:t.bgRaised,border:`1px solid ${t.border}`,padding:"2rem",display:"flex",flexDirection:"column",gap:"1rem",minHeight:"100%"}}>
-    <h3 style={{fontFamily:"'Sora',sans-serif",fontSize:"1.5rem",color:t.text,margin:0}}>{service.title}</h3>
+    <h3 style={{fontFamily:"'Inter',sans-serif",fontSize:"1.5rem",color:t.text,margin:0}}>{service.title}</h3>
     <p style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.7,margin:0}}>{service.summary}</p>
     <p style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.65,margin:0}}><strong style={{color:t.text}}>For:</strong> {service.audience}</p>
     <ul style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.6,margin:0,paddingLeft:"1.15rem"}}>{service.includes.map(item=><li key={item}>{item}</li>)}</ul>
@@ -24,8 +24,8 @@ export default function ServicesPage({ t }) {
       <SectionHeader t={t} label="Services" title="Websites and software built around real work." subtitle="Tell us the outcome you need. We will scope the smallest useful build, explain the trade-offs, and support it after launch." />
       <div className="project-grid">{SERVICES.map(service=><ServiceCard key={service.id} t={t} service={service} />)}</div>
       <section aria-labelledby="process-title" style={{marginTop:"4rem",borderTop:`1px solid ${t.border}`,paddingTop:"3rem"}}>
-        <h2 id="process-title" style={{fontFamily:"'Sora',sans-serif",fontSize:"var(--fluid-h2)",color:t.text,margin:"0 0 1.5rem"}}>How we work</h2>
-        <div className="project-grid">{[["Discover","Understand users, records, money flow and constraints."],["Design","Agree screens, scope and success measures before building."],["Build","Build in reviewable steps with testing along the way."],["Launch and support","Train users, fix issues and improve from real feedback."]].map(([title,text])=><article key={title} style={{border:`1px solid ${t.border}`,padding:"1.5rem",background:t.bgRaised}}><h3 style={{fontFamily:"'Sora',sans-serif",color:t.text,margin:"0 0 0.75rem"}}>{title}</h3><p style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.65,margin:0}}>{text}</p></article>)}</div>
+        <h2 id="process-title" style={{fontFamily:"'Inter',sans-serif",fontSize:"var(--fluid-h2)",color:t.text,margin:"0 0 1.5rem"}}>How we work</h2>
+        <div className="project-grid">{[["Discover","Understand users, records, money flow and constraints."],["Design","Agree screens, scope and success measures before building."],["Build","Build in reviewable steps with testing along the way."],["Launch and support","Train users, fix issues and improve from real feedback."]].map(([title,text])=><article key={title} style={{border:`1px solid ${t.border}`,padding:"1.5rem",background:t.bgRaised}}><h3 style={{fontFamily:"'Inter',sans-serif",color:t.text,margin:"0 0 0.75rem"}}>{title}</h3><p style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.65,margin:0}}>{text}</p></article>)}</div>
       </section>
     </div></main>;
 }

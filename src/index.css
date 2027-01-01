@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -48,7 +48,7 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Sora', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 600;
   letter-spacing: -0.01em;
   text-transform: none;
@@ -201,7 +201,7 @@ textarea::-webkit-scrollbar {
   margin-bottom: 0.3em;
 }
 .work-row-title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(0.9375rem, 2vw, 1.25rem);
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -619,7 +619,7 @@ textarea:focus-visible,
   border-bottom-right-radius: 40px;
 }
 
-/* ─── CLASH/SYNE EDITORIAL TYPOGRAPHY & SPACING ─────────────────── */
+/* ─── PROFESSIONAL BUSINESS TYPOGRAPHY & SPACING ─────────────────── */
 .tracking-wide {
   letter-spacing: 0.06em !important;
 }

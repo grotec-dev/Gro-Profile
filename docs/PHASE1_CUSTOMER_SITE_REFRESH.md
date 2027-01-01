@@ -77,3 +77,11 @@ After Save is confirmed, Rio pushes this branch only. Ikedinachi reviews, create
 - One further GroTec project will be worked on after this site, then the site project list will be updated with its approved name, proof and link.
 - Final LinkedIn confirmation if Ikedinachi resends the link.
 - Real team photos and approved project screenshots when his system or team assets are available.
+
+## Business trust, font and main logo update
+
+- Font: Inter for headings and body. Sora, Cormorant Garamond and JetBrains Mono were removed so the site reads like a serious business service, not a decorative portfolio.
+- Main logo: the dark-theme GroTec logo is primary in the dark charcoal header, dark hero band and dark footer, full logo with tagline visible and contained, not cut.
+- Page balance: dark brand bands at top and bottom, calm white and light grey content sections, one indigo-navy accent, green only for WhatsApp.
+- Trust signals: clear services, testable project demos, founded 2026, Enugu base, WhatsApp and email contact, clear scope before build and support after launch. No invented testimonials, client logos, metrics or prices.
+- Mobile WhatsApp: small circular icon only on screens up to 640px, accessible label retained, safe-area bottom spacing.

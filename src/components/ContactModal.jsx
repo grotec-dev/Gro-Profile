@@ -151,7 +151,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
           </svg>
         </button>
 
-        <h2 style={{ fontFamily: "'Sora', sans-serif", fontSize: "1.5rem", fontWeight: 700, color: t.text, margin: "0 0 2rem 0", letterSpacing: "-0.02em" }}>
+        <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: "1.5rem", fontWeight: 700, color: t.text, margin: "0 0 2rem 0", letterSpacing: "-0.02em" }}>
           {submitted ? "Project Initiated" : "Start a Project"}
         </h2>
 
@@ -160,7 +160,7 @@ export default function ContactModal({ t, open, onClose, initialState }) {
             <div style={{ width: "4rem", height: "4rem", borderRadius: "50%", background: t.tealDim, display: "flex", alignItems: "center", justifyContent: "center", color: t.teal, marginBottom: "1.5rem" }}>
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
             </div>
-            <h2 style={{ fontFamily: "'Sora', sans-serif", fontSize: "1.5rem", fontWeight: 700, color: t.text, marginBottom: "0.75rem", letterSpacing: "-0.01em" }}>
+            <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: "1.5rem", fontWeight: 700, color: t.text, marginBottom: "0.75rem", letterSpacing: "-0.01em" }}>
               Submission Successful
             </h2>
             <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "1rem", color: t.textSub, lineHeight: 1.6, maxWidth: "20rem", margin: 0 }}>

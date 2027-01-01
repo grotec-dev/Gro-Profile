@@ -173,7 +173,7 @@ const BentoMemberCard = ({ m, index, t }) => {
       <div style={{ padding: "2rem 1.5rem", flex: 1, display: "flex", flexDirection: "column", justifyContent: "space-between", transform: h ? "translateY(-2px)" : "translateY(0)", transition: "transform 0.3s ease" }}>
         <div>
           <div style={{ fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", color: t.purpleText, fontFamily: "'Inter',sans-serif", marginBottom: "0.5em" }}>{m.role}</div>
-          <h3 style={{ fontFamily: "'Sora',sans-serif", fontSize: "1.125rem", fontWeight: 700, color: t.text, marginBottom: "0.5em", letterSpacing: "-0.02em", margin: "0 0 0.5em 0" }}>{m.name}</h3>
+          <h3 style={{ fontFamily: "'Inter',sans-serif", fontSize: "1.125rem", fontWeight: 700, color: t.text, marginBottom: "0.5em", letterSpacing: "-0.02em", margin: "0 0 0.5em 0" }}>{m.name}</h3>
           <p style={{ fontSize: "0.875rem", color: t.textSub, lineHeight: 1.74, fontFamily: "'Inter',sans-serif", margin: 0 }}>{m.bio}</p>
         </div>
       </div>
@@ -192,7 +192,7 @@ export default function AboutPage({ t }) {
         <div style={{ maxWidth: "80rem", margin: "0 auto", padding: "0 clamp(1.25rem, 4vw, 2.5rem)" }}>
           <div style={{ maxWidth: "48rem" }}>
             <Label t={t}>Our Company</Label>
-            <h1 style={{ fontFamily: "'Sora', sans-serif", fontSize: "clamp(2.25rem, 4.5vw, 3.5rem)", fontWeight: 600, lineHeight: 1.05, letterSpacing: "-0.02em", color: t.text, margin: "1.5rem 0" }}>
+            <h1 style={{ fontFamily: "'Inter', sans-serif", fontSize: "clamp(2.25rem, 4.5vw, 3.5rem)", fontWeight: 600, lineHeight: 1.05, letterSpacing: "-0.02em", color: t.text, margin: "1.5rem 0" }}>
               Built around real problems.
             </h1>
             <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "1.125rem", color: t.textSub, lineHeight: 1.8, margin: 0 }}>
@@ -207,7 +207,7 @@ export default function AboutPage({ t }) {
         <div style={{ maxWidth: "80rem", margin: "0 auto", padding: "0 clamp(1.25rem, 4vw, 2.5rem)" }}>
           <div style={{ marginBottom: "3.5rem" }}>
             <span style={{ fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", color: t.purpleText, fontFamily: "'Inter',sans-serif" }}>Leadership</span>
-            <h2 style={{ fontFamily: "'Sora', sans-serif", fontSize: "2rem", fontWeight: 600, letterSpacing: "-0.01em", color: t.text, marginTop: "0.5rem", marginBottom: "0" }}>
+            <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: "2rem", fontWeight: 600, letterSpacing: "-0.01em", color: t.text, marginTop: "0.5rem", marginBottom: "0" }}>
               The minds behind GroTec
             </h2>
           </div>
@@ -225,7 +225,7 @@ export default function AboutPage({ t }) {
         <div style={{ maxWidth: "80rem", margin: "0 auto", padding: "0 clamp(1.25rem, 4vw, 2.5rem)" }}>
           <div style={{ maxWidth: "48rem" }}>
             <span style={{ fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", color: t.purpleText, fontFamily: "'Inter',sans-serif" }}>Advantage</span>
-            <h2 style={{ fontFamily: "'Sora', sans-serif", fontSize: "clamp(2rem, 4vw, 3rem)", fontWeight: 600, letterSpacing: "-0.02em", color: t.text, marginTop: "0.5rem", marginBottom: "1.5rem" }}>
+            <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: "clamp(2rem, 4vw, 3rem)", fontWeight: 600, letterSpacing: "-0.02em", color: t.text, marginTop: "0.5rem", marginBottom: "1.5rem" }}>
               Our community keeps us learning.
             </h2>
             <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "1.125rem", color: t.textSub, lineHeight: 1.8, margin: 0 }}>

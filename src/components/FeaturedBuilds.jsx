@@ -3,7 +3,7 @@ import { PROJECTS } from "../siteData";
 export function ProjectCard({ t, project }) {
   return <article className="project-card" style={{background:t.bg,border:`1px solid ${t.border}`,padding:"2rem",display:"flex",flexDirection:"column",gap:"1rem",minHeight:"100%"}}>
     <div><p style={{color:t.purpleText,fontFamily:"'Inter',sans-serif",fontSize:"0.75rem",fontWeight:700,letterSpacing:"0.12em",textTransform:"uppercase",margin:"0 0 0.75rem"}}>{project.label}</p>
-    <h3 style={{fontFamily:"'Sora',sans-serif",fontSize:"1.75rem",color:t.text,margin:0}}>{project.title}</h3>
+    <h3 style={{fontFamily:"'Inter',sans-serif",fontSize:"1.75rem",color:t.text,margin:0}}>{project.title}</h3>
     <p style={{color:t.textDim,fontFamily:"'Inter',sans-serif",fontSize:"0.875rem",margin:"0.35rem 0 0"}}>{project.year}</p></div>
     <p style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.7,margin:0}}>{project.summary}</p>
     <ul style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.6,margin:0,paddingLeft:"1.15rem"}}>{project.proof.map(item=><li key={item}>{item}</li>)}</ul>

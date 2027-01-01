@@ -16,7 +16,7 @@ export function SectionHeader({ t, label, title, subtitle, align = "left" }) {
       <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit, minmax(min(20rem, 100%), 1fr))",gap:"var(--fluid-gap)",alignItems:"end",marginBottom:"clamp(2.5rem,5vw,4.5rem)"}}>
         <div>
           <Label t={t}>{label}</Label>
-          <h2 style={{fontFamily: "'Sora',sans-serif",fontSize: "var(--fluid-h2)",fontWeight: 600,lineHeight: 1.15,letterSpacing: "-0.01em",color: t.text,margin: 0}}>
+          <h2 style={{fontFamily: "'Inter',sans-serif",fontSize: "var(--fluid-h2)",fontWeight: 600,lineHeight: 1.15,letterSpacing: "-0.01em",color: t.text,margin: 0}}>
             {title}
           </h2>
         </div>
@@ -33,7 +33,7 @@ export function SectionHeader({ t, label, title, subtitle, align = "left" }) {
     <div style={{ textAlign: align, marginBottom: "clamp(2rem,4.5vw,3.5rem)" }}>
       <Label t={t} align={align}>{label}</Label>
       <h2 style={{
-        fontFamily: "'Sora',sans-serif",
+        fontFamily: "'Inter',sans-serif",
         fontSize: "var(--fluid-h2)",
         fontWeight: 600,
         lineHeight: 1.15,
@@ -61,7 +61,7 @@ export function SectionHeader({ t, label, title, subtitle, align = "left" }) {
   );
 }
 
-export function Btn({t, href, children, primary=false, small=false, onClick}) {
+export function Btn({t, href, children, primary=false, small=false, dark=false, onClick}) {
   const [h,setH] = useState(false);
   const base = {
     display:"inline-flex", alignItems:"center", gap:"0.5rem",
@@ -79,7 +79,7 @@ export function Btn({t, href, children, primary=false, small=false, onClick}) {
   };
   const style = primary
     ? { ...base, background: h ? t.purpleL : t.purple, color:"#fff", boxShadow: h ? "0 0.375rem 1rem rgba(16,20,24,0.12)" : "none", transform: h ? "translateY(-0.0625rem)" : "none" }
-    : { ...base, background: h ? t.bgHover : "transparent", color: h ? t.text : t.textSub, border:`1px solid ${ h ? t.borderHov : t.border}`, transform: h ? "translateY(-0.0625rem)" : "none" };
+    : { ...base, background: dark ? (h ? "#20252C" : "transparent") : (h ? t.bgHover : "transparent"), color: dark ? "#FFFFFF" : (h ? t.text : t.textSub), border:`1px solid ${dark ? "#343C46" : (h ? t.borderHov : t.border)}`, transform: h ? "translateY(-0.0625rem)" : "none" };
   const handleClick = (e) => {
     if (onClick) {
       e.preventDefault();

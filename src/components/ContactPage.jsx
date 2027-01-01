@@ -259,7 +259,7 @@ export default function ContactPage() {
             Contact / Initiate
           </div>
           <h1 style={{
-            fontFamily: "'Sora', sans-serif",
+            fontFamily: "'Inter', sans-serif",
             fontSize: "clamp(2.25rem, 4.5vw, 3.5rem)",
             fontWeight: 600,
             letterSpacing: "-0.02em",
@@ -368,7 +368,7 @@ export default function ContactPage() {
                   </svg>
                 </div>
                 <h2 style={{
-                  fontFamily: "'Sora', sans-serif",
+                  fontFamily: "'Inter', sans-serif",
                   fontSize: "clamp(1.75rem, 3vw, 2.5rem)",
                   fontWeight: 600,
                   letterSpacing: "-0.01em",
