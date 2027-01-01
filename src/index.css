@@ -636,7 +636,8 @@ textarea:focus-visible,
   border-bottom-right-radius: 100px;
 }
 
-.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr));gap:1.25rem}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.25rem,3vw,2rem)}
+@media (max-width:760px){.project-grid{grid-template-columns:1fr}.project-card figure img{max-height:13.125rem !important}}
 .proof-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr));gap:1px;background:var(--theme-border);border:1px solid var(--theme-border)}
 .whatsapp-float{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:300;background:#147A4D;color:#fff;text-decoration:none;font-family:'Inter',sans-serif;font-weight:700;padding:0.75rem 1rem;border-radius:999px;box-shadow:0 0.5rem 1.25rem rgba(16,20,24,0.18);min-height:2.75rem;display:inline-flex;align-items:center;justify-content:center;gap:0.5rem}
 .whatsapp-float__icon{width:1.35rem;height:1.35rem;flex:0 0 auto}

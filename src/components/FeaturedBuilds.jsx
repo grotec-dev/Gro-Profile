@@ -11,19 +11,19 @@ export function ProjectCard({ t, project }) {
         display: "flex",
         flexDirection: "column",
         minHeight: "100%",
-        overflow: "hidden",
+        overflow: "hidden", borderRadius: "1.25rem", boxShadow: "0 1rem 2.5rem rgba(16,20,24,0.07)",
       }}
     >
       {project.image && (
-        <figure style={{ margin: 0, background: t.bgRaised, borderBottom: `1px solid ${t.border}` }}>
+        <figure style={{ margin: 0, background: t.bgRaised, borderBottom: `1px solid ${t.border}`, padding: "0.9rem 0.9rem 0.75rem" }}>
           <img
             src={project.image}
             alt={project.imageAlt}
             width="1200"
-            height="750"
+            height="675"
             loading="lazy"
             decoding="async"
-            style={{ display: "block", width: "100%", aspectRatio: "16 / 10", objectFit: "cover" }}
+            style={{ display: "block", width: "100%", aspectRatio: "16 / 9", maxHeight: "16.25rem", objectFit: "cover", objectPosition: "center", borderRadius: "0.75rem", border: `1px solid ${t.border}`, boxShadow: "0 0.75rem 1.75rem rgba(16,20,24,0.10)" }}
           />
           <figcaption
             style={{
@@ -32,7 +32,7 @@ export function ProjectCard({ t, project }) {
               fontSize: "0.75rem",
               fontWeight: 600,
               letterSpacing: "0.04em",
-              padding: "0.65rem 1rem",
+              padding: "0.8rem 0.15rem 0",
             }}
           >
             {project.imageCaption}
