@@ -5,7 +5,7 @@ export function Label({t, children, align="left"}) {
   return (
     <div style={{display:"flex",alignItems:"center",justifyContent: align==="center"?"center":"flex-start", gap:"0.625rem",marginBottom:"1rem"}}>
       <div style={{width:"1.125rem",height:"1px",background:t.purple,flexShrink:0}}/>
-      <span style={{fontSize:"var(--fluid-label)",fontWeight:600,letterSpacing:"0.16em",textTransform:"uppercase",color:t.purpleText,fontFamily:"'JetBrains Mono',monospace"}}>{children}</span>
+      <span style={{fontSize:"var(--fluid-label)",fontWeight:600,letterSpacing:"0.16em",textTransform:"uppercase",color:t.purpleText,fontFamily:"'Inter',sans-serif"}}>{children}</span>
     </div>
   );
 }
@@ -72,13 +72,13 @@ export function Btn({t, href, children, primary=false, small=false, onClick}) {
     textTransform:"none",
     textDecoration:"none",
     borderRadius:"999px",
-    padding: small ? "0.5625rem 1.125rem" : "0.8125rem 1.625rem",
+    padding: small ? "0.75rem 1.125rem" : "0.875rem 1.625rem", minHeight:"2.75rem", justifyContent:"center",
     transition:"all 0.22s var(--ease-antigravity)",
     cursor:"pointer",
     border:"none",
   };
   const style = primary
-    ? { ...base, background: h ? t.purpleL : t.purple, color:"#fff", boxShadow: h ? "0 0.5rem 1.5rem rgba(111,91,234,0.28)" : "none", transform: h ? "translateY(-0.0625rem)" : "none" }
+    ? { ...base, background: h ? t.purpleL : t.purple, color:"#fff", boxShadow: h ? "0 0.375rem 1rem rgba(16,20,24,0.12)" : "none", transform: h ? "translateY(-0.0625rem)" : "none" }
     : { ...base, background: h ? t.bgHover : "transparent", color: h ? t.text : t.textSub, border:`1px solid ${ h ? t.borderHov : t.border}`, transform: h ? "translateY(-0.0625rem)" : "none" };
   const handleClick = (e) => {
     if (onClick) {
@@ -86,7 +86,8 @@ export function Btn({t, href, children, primary=false, small=false, onClick}) {
       onClick();
     }
   };
-  return <a href={href || "#"} onClick={handleClick} style={style} onMouseEnter={()=>setH(true)} onMouseLeave={()=>setH(false)}>{children}</a>;
+  const external = href && href.startsWith("http");
+  return <a href={href || "#"} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} onClick={handleClick} style={style} onMouseEnter={()=>setH(true)} onMouseLeave={()=>setH(false)}>{children}</a>;
 }
 
 export function SvgIcon({path, size=20, color, sw=1.6}) {

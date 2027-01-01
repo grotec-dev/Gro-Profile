@@ -1,23 +1,21 @@
 import { useState, useEffect } from "react";
-import { DARK } from "./components/theme";
+import { LIGHT } from "./components/theme";
 import Nav from "./components/Nav";
 import Hero from "./components/Hero";
-import Testimonials from "./components/Testimonials";
 import Community from "./components/Community";
 import { CTABanner, Footer } from "./components/CTABanner";
 import ContactModal from "./components/ContactModal";
 import PrivacyPolicy from "./components/LegalNotice";
 import ContactPage from "./components/ContactPage";
 import AboutPage from "./components/AboutPage";
-import ServicesPage from "./components/ServicesPage";
+import ServicesPage, { ServicesPreview } from "./components/ServicesPage";
 import PortfolioPage from "./components/PortfolioPage";
 import FeaturedBuilds from "./components/FeaturedBuilds";
 
 export default function App() {
-  const [scrolled, setScrolled] = useState(false);
   const [page, setPage] = useState("home");
   const [contactState, setContactState] = useState({ open: false, service: "Development", description: "" });
-  const t = DARK;
+  const t = LIGHT;
 
   const openContact = (service = "Development", description = "") => {
     const isOpen = typeof service === 'boolean' ? service : true;
@@ -52,12 +50,6 @@ export default function App() {
   }, [page]);
 
   useEffect(() => {
-    const h = () => setScrolled(window.scrollY > 50);
-    window.addEventListener("scroll", h, { passive: true });
-    return () => window.removeEventListener("scroll", h);
-  }, []);
-
-  useEffect(() => {
     document.body.style.background = t.bg;
     document.body.style.color = t.text;
   }, [t.bg, t.text]);
@@ -71,14 +63,14 @@ export default function App() {
       "--theme-teal": t.teal, "--theme-border-accent": t.borderAccent,
       "--theme-text": t.text, "--theme-text-sub": t.textSub,
     }}>
-      <Nav t={t} scrolled={scrolled} setPage={setPage} page={page} openContact={openContact} />
-      
+      <Nav t={t} setPage={setPage} page={page} openContact={openContact} />
+
       {page === "home" && (
         <main id="main-content">
-          <Hero t={t} setPage={setPage} openContact={openContact} />
+          <Hero t={t} setPage={setPage} />
+          <ServicesPreview t={t} setPage={setPage} />
           <FeaturedBuilds t={t} setPage={setPage} />
-          <Community t={t} dark={true} onContactClick={openContact} />
-          <Testimonials t={t} />
+          <Community t={t} onContactClick={openContact} />
         </main>
       )}
 
@@ -109,8 +101,9 @@ export default function App() {
       {page !== "contact" && page !== "privacy" && (
         <CTABanner t={t} onContactClick={openContact} />
       )}
-      
-      <Footer setPage={setPage} />
+
+      <Footer t={t} setPage={setPage} />
+      <a className="whatsapp-float" href="https://wa.me/2347087138267?text=Hello%20GroTec%2C%20I%20saw%20your%20website%20and%20I%20want%20to%20discuss%20a%20website%20or%20software%20project%20for%20my%20organisation." target="_blank" rel="noopener noreferrer" aria-label="Chat with GroTec on WhatsApp">WhatsApp</a>
       <ContactModal t={t} open={contactState.open} initialState={contactState} onClose={() => setContactState(prev => ({...prev, open: false}))} />
     </div>
   );

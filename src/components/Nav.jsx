@@ -1,9 +1,9 @@
 import { useState } from "react";
-import { Btn } from "./shared";
-import logoDark from "../assets/grotec-logo-dark.png";
+import logoLight from "../assets/grotec-logo-light.png";
+import { CONTACT } from "../siteData";
 
 /* ─── NAVIGATION ────────────────────────────────────────────────────────────── */
-export default function Nav({t, scrolled, setPage, page, openContact}) {
+export default function Nav({t, setPage, page}) {
   const [open,setOpen] = useState(false);
   const [hLink,setHLink] = useState(null);
   const links = [["home","Home"],["about","About"],["services","Services"],["portfolio","Portfolio"],["contact","Contact"]];
@@ -17,18 +17,18 @@ export default function Nav({t, scrolled, setPage, page, openContact}) {
   return (
     <header role="banner" style={{
       position:"fixed", top:0, left:0, right:0, zIndex:200,
-      background: scrolled ? t.navBg : "transparent",
-      borderBottom: `1px solid ${scrolled ? t.border : "transparent"}`,
-      backdropFilter: scrolled ? "blur(4px)" : "none",
+      background: t.navBg,
+      borderBottom: `1px solid ${t.border}`,
+      backdropFilter: "none",
       transition:"background 0.3s ease, border-color 0.3s ease",
     }}>
       <nav style={{maxWidth:"80rem",margin:"0 auto",padding:"0 clamp(1.25rem, 4vw, 2.5rem)",height:"4rem",display:"flex",alignItems:"center",justifyContent:"space-between",gap:"1.5rem"}}>
         <a href="#top" onClick={(e) => handleNavClick(e, 'home')} style={{display:"flex",alignItems:"center",gap:"0.625rem",textDecoration:"none",flexShrink:0}}>
           <picture>
-            <img 
-              src={logoDark} 
-              alt="GroTec logo" 
-              style={{height:"2rem",display:"block"}}
+            <img
+              src={logoLight}
+              alt="GroTec, Grow Build Together" width="968" height="258"
+              style={{height:"2rem",width:"auto",maxWidth:"10rem",objectFit:"contain",display:"block"}}
               fetchPriority="high"
               loading="eager"
             />
@@ -46,23 +46,23 @@ export default function Nav({t, scrolled, setPage, page, openContact}) {
 
         <div style={{display:"flex",alignItems:"center",gap:"0.625rem",flexShrink:0}}>
           <div className="gt-nav-d">
-            <button 
-              onClick={() => openContact(true)} 
+            <button
+              onClick={() => window.open(CONTACT.whatsappUrl, "_blank", "noopener,noreferrer")}
               className="cursor-pointer select-none"
               style={{
                 display:"inline-flex", alignItems:"center", gap:"0.5625rem",
                 fontFamily:"'Inter',sans-serif", fontSize:"0.875rem", fontWeight:500,
                 letterSpacing:"0", textTransform:"none", borderRadius:"999px",
                 padding:"0.75rem 1.5rem", transition:"all 0.22s ease",
-                border:"none", background:"#6F5BEA", color:"#fff"
+                border:"none", background:t.purple, color:"#fff"
               }}
             >
-              Start a Project
+              Chat on WhatsApp
             </button>
           </div>
           <button className="gt-nav-m" onClick={()=>setOpen(!open)}
-            aria-label={open ? "Close navigation menu" : "Open navigation menu"}
-            style={{display:"none",background:"none",border:`1px solid ${t.border}`,cursor:"pointer",width:"2.25rem",height:"2.25rem",alignItems:"center",justifyContent:"center",flexShrink:0}}>
+            aria-label={open ? "Close navigation menu" : "Open navigation menu"} aria-expanded={open}
+            style={{display:"none",background:"none",border:`1px solid ${t.border}`,cursor:"pointer",width:"2.75rem",height:"2.75rem",alignItems:"center",justifyContent:"center",flexShrink:0}}>
             {open ? (
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={t.textSub} strokeWidth="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
             ) : (
@@ -81,18 +81,18 @@ export default function Nav({t, scrolled, setPage, page, openContact}) {
             </a>
           ))}
           <div style={{marginTop:"1.25rem"}}>
-            <button 
-              onClick={() => { setOpen(false); openContact(true); }} 
+            <button
+              onClick={() => { setOpen(false); window.open(CONTACT.whatsappUrl, "_blank", "noopener,noreferrer"); }}
               className="cursor-pointer select-none"
               style={{
                 display:"inline-flex", alignItems:"center", gap:"0.5625rem",
                 fontFamily:"'Inter',sans-serif", fontSize:"0.875rem", fontWeight:500,
                 letterSpacing:"0", textTransform:"none", borderRadius:"999px",
                 padding:"0.75rem 1.5rem", transition:"all 0.22s ease",
-                border:"none", background:"#6F5BEA", color:"#fff", width:"100%", justifyContent:"center"
+                border:"none", background:t.purple, color:"#fff", width:"100%", justifyContent:"center"
               }}
             >
-              Start a Project
+              Chat on WhatsApp
             </button>
           </div>
         </div>

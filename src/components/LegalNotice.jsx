@@ -33,7 +33,7 @@ export default function PrivacyPolicy({t, onBack}) {
   return (
     <main id="main-content" style={{background: t.bg, minHeight: "100vh"}}>
       <div style={{maxWidth: "50rem", margin: "0 auto", padding: "clamp(5rem,10vw,8rem) clamp(1.25rem,4vw,2.5rem)"}}>
-        <button onClick={onBack} style={{background:"none", border:"none", color:t.textSub, fontSize:"0.875rem", fontFamily:"'Inter',sans-serif", fontWeight:600, cursor:"pointer", marginBottom:"3rem", display:"flex", alignItems:"center", gap:"0.5rem", transition:"color 0.2s"}} onMouseEnter={e => e.currentTarget.style.color=t.purple} onMouseLeave={e => e.currentTarget.style.color=t.textSub}>
+        <button onClick={onBack} style={{background:"none", border:"none", color:t.textSub, fontSize:"0.875rem", fontFamily:"'Inter',sans-serif", fontWeight:600, cursor:"pointer", marginBottom:"3rem", display:"flex", alignItems:"center", gap:"0.5rem", transition:"color 0.2s"}} onMouseEnter={e => e.currentTarget.style.color=t.purpleText} onMouseLeave={e => e.currentTarget.style.color=t.textSub}>
           ← Back to GroTec
         </button>
 
@@ -72,7 +72,7 @@ export default function PrivacyPolicy({t, onBack}) {
 
         <div style={sectionStyle}>
           <h2 style={h2Style}>4. Data Security</h2>
-          <p style={pStyle}>We use standard security measures to protect your data. However, no database or transmission over the internet is 100% secure — so we cannot promise absolute security.</p>
+          <p style={pStyle}>We use standard security measures to protect your data. However, no database or transmission over the internet is 100% secure - so we cannot promise absolute security.</p>
         </div>
 
         <div style={sectionStyle}>
@@ -84,7 +84,7 @@ export default function PrivacyPolicy({t, onBack}) {
             <li style={{marginBottom: "0.5rem"}}>Ask us to delete your data.</li>
             <li style={{marginBottom: "0.5rem"}}>Object to how we use your data.</li>
           </ul>
-          <p style={pStyle}>To use these rights, email us at <a href="mailto:gro.tec@grotec.dev" style={{color:t.purple, textDecoration:"none"}}>gro.tec@grotec.dev</a>.</p>
+          <p style={pStyle}>To use these rights, email us at <a href="mailto:gro.tec@grotec.dev" style={{color:t.purpleText, textDecoration:"none"}}>gro.tec@grotec.dev</a>.</p>
         </div>
 
         <div style={sectionStyle}>
@@ -99,7 +99,7 @@ export default function PrivacyPolicy({t, onBack}) {
 
         <div style={{marginBottom: "2rem"}}>
           <h2 style={h2Style}>8. Contact Us</h2>
-          <p style={pStyle}>If you have questions about your privacy, email us at <a href="mailto:gro.tec@grotec.dev" style={{color:t.purple, textDecoration:"none"}}>gro.tec@grotec.dev</a>.</p>
+          <p style={pStyle}>If you have questions about your privacy, email us at <a href="mailto:gro.tec@grotec.dev" style={{color:t.purpleText, textDecoration:"none"}}>gro.tec@grotec.dev</a>.</p>
         </div>
       </div>
     </main>

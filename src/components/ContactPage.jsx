@@ -15,7 +15,7 @@ const HoverLink = ({ href, label, external = true }) => {
         display: "inline-flex",
         alignItems: "center",
         gap: "0.5rem",
-        color: h ? "#F7F7FA" : "#A5A5B3",
+        color: h ? "#101418" : "#4B5563",
         textDecoration: "none",
         fontFamily: "'Inter', sans-serif",
         fontSize: "0.9375rem",
@@ -56,8 +56,8 @@ const CommunityGate = ({ href, label, icon }) => {
         alignItems: "center",
         gap: "0.875rem",
         padding: "1rem 0",
-        borderBottom: "1px solid #2A2A36",
-        color: h ? "#F7F7FA" : "#A5A5B3",
+        borderBottom: "1px solid #E3E6EA",
+        color: h ? "#101418" : "#4B5563",
         textDecoration: "none",
         fontFamily: "'Inter', sans-serif",
         fontSize: "0.9375rem",
@@ -72,7 +72,7 @@ const CommunityGate = ({ href, label, icon }) => {
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        border: `1px solid ${h ? "#6b6b78" : "#2A2A36"}`,
+        border: `1px solid ${h ? "#667085" : "#E3E6EA"}`,
         flexShrink: 0,
         transition: "border-color 0.2s ease-out",
       }}>
@@ -101,11 +101,11 @@ const SectionLabel = ({ children }) => (
     fontWeight: 700,
     letterSpacing: "0.2em",
     textTransform: "uppercase",
-    color: "#6b6b78",
+    color: "#667085",
     fontFamily: "'Inter', sans-serif",
     marginBottom: "1.5rem",
     paddingBottom: "0.75rem",
-    borderBottom: "1px solid #2A2A36",
+    borderBottom: "1px solid #E3E6EA",
   }}>
     {children}
   </div>
@@ -137,8 +137,8 @@ function SubmitBtn({ sending }) {
         gap: "0.75rem",
         width: "100%",
         padding: "1.125rem 2rem",
-        background: sending ? "#2A2A36" : (h ? "#8172F0" : "#6F5BEA"),
-        color: sending ? "#6b6b78" : "#F7F7FA",
+        background: sending ? "#E3E6EA" : (h ? "#32377A" : "#3B3F8F"),
+        color: sending ? "#667085" : "#FFFFFF",
         border: "none",
         borderRadius: "999px",
         fontFamily: "'Inter', sans-serif",
@@ -218,34 +218,34 @@ export default function ContactPage() {
 
   const fieldBase = {
     width: "100%",
-    background: "transparent",
-    color: "#F7F7FA",
+    background: "#F7F8FA",
+    color: "#101418",
     border: "none",
-    borderBottom: "1px solid #2A2A36",
+    borderBottom: "1px solid #E3E6EA",
     borderRadius: 0,
     padding: "1rem 0",
     fontFamily: "'Inter', sans-serif",
     fontSize: "1rem",
     outline: "none",
     transition: "border-color 0.3s",
-    caretColor: "#F7F7FA",
+    caretColor: "#101418",
   };
 
   const fieldStyle = (f, val) => ({
     ...fieldBase,
     borderBottomColor:
       focused === f
-        ? "#F7F7FA"
+        ? "#101418"
         : touched[f] && validate(f, val)
-        ? "#EF4444"
-        : "#2A2A36",
+        ? "#B42318"
+        : "#E3E6EA",
     opacity: sending ? 0.5 : 1,
   });
 
   return (
     <main
       id="main-content"
-      style={{ minHeight: "100vh", background: "#0D0D12", padding: "clamp(6rem, 12vw, 9rem) 0 6rem" }}
+      style={{ minHeight: "100vh", background: "#FFFFFF", padding: "clamp(6rem, 12vw, 9rem) 0 6rem" }}
     >
       <div style={{ maxWidth: "80rem", margin: "0 auto", padding: "0 clamp(1.25rem, 4vw, 2.5rem)" }}>
 
@@ -253,7 +253,7 @@ export default function ContactPage() {
         <div style={{ marginBottom: "clamp(4rem, 8vw, 6rem)", maxWidth: "52rem" }}>
           <div style={{
             fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.22em",
-            textTransform: "uppercase", color: "#6b6b78",
+            textTransform: "uppercase", color: "#667085",
             fontFamily: "'Inter', sans-serif", marginBottom: "1.5rem",
           }}>
             Contact / Initiate
@@ -263,7 +263,7 @@ export default function ContactPage() {
             fontSize: "clamp(2.25rem, 4.5vw, 3.5rem)",
             fontWeight: 600,
             letterSpacing: "-0.02em",
-            color: "#F7F7FA",
+            color: "#101418",
             lineHeight: 1.05,
             margin: "0 0 2rem 0",
           }}>
@@ -272,17 +272,17 @@ export default function ContactPage() {
           <p style={{
             fontFamily: "'Inter', sans-serif",
             fontSize: "1rem",
-            color: "#A5A5B3",
+            color: "#4B5563",
             lineHeight: 1.8,
             maxWidth: "40rem",
             margin: 0,
           }}>
-            Let&apos;s align your product architecture, brand design, or market strategy. Tell us what you are building, and we will get back to you within 24 hours.
+            Tell us what is slowing your organisation down. WhatsApp is the fastest door, and email is available for documents and detailed briefs.
           </p>
         </div>
 
         {/* ── DIVIDER ── */}
-        <div style={{ height: "1px", background: "#2A2A36", marginBottom: "clamp(4rem, 8vw, 6rem)" }} />
+        <div style={{ height: "1px", background: "#E3E6EA", marginBottom: "clamp(4rem, 8vw, 6rem)" }} />
 
         {/* ── SPLIT LAYOUT ── */}
         <div style={{
@@ -301,8 +301,10 @@ export default function ContactPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "1.125rem" }}>
                 <HoverLink href="mailto:gro.tec@grotec.dev" label="gro.tec@grotec.dev" external={false} />
                 <HoverLink href="https://x.com/Grotecdev" label="X (Twitter)" />
-                <HoverLink href="https://linkedin.com/company/grotec" label="LinkedIn" />
+                <HoverLink href="https://wa.me/2347087138267?text=Hello%20GroTec%2C%20I%20saw%20your%20website%20and%20I%20want%20to%20discuss%20a%20website%20or%20software%20project%20for%20my%20organisation." label="WhatsApp +234 708 713 8267" />
+                <HoverLink href="https://github.com/grotec-dev" label="GitHub" />
                 <HoverLink href="https://instagram.com/grotec.dev" label="Instagram" />
+                <HoverLink href="https://linkedin.com/company/grotec" label="LinkedIn" />
               </div>
             </div>
 
@@ -312,11 +314,11 @@ export default function ContactPage() {
               <p style={{
                 fontFamily: "'Inter', sans-serif",
                 fontSize: "0.875rem",
-                color: "#6b6b78",
+                color: "#667085",
                 lineHeight: 1.7,
                 margin: "0 0 1.5rem 0",
               }}>
-                Want a quick text conversation with our team or community? Jump straight into our active entry gates:
+                For community conversation, join one of these channels:
               </p>
               <div>
                 <CommunityGate
@@ -357,11 +359,11 @@ export default function ContactPage() {
               <div style={{ padding: "4rem 0" }}>
                 <div style={{
                   width: "3rem", height: "3rem",
-                  border: "1px solid #2A2A36",
+                  border: "1px solid #E3E6EA",
                   display: "flex", alignItems: "center", justifyContent: "center",
                   marginBottom: "2rem",
                 }}>
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F7F7FA" strokeWidth="2">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#101418" strokeWidth="2">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
                 </div>
@@ -370,13 +372,13 @@ export default function ContactPage() {
                   fontSize: "clamp(1.75rem, 3vw, 2.5rem)",
                   fontWeight: 600,
                   letterSpacing: "-0.01em",
-                  color: "#F7F7FA",
+                  color: "#101418",
                   marginBottom: "1rem",
                 }}>
                   Brief Received.
                 </h2>
-                <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "1rem", color: "#A5A5B3", lineHeight: 1.7, maxWidth: "28rem", margin: 0 }}>
-                  Thank you. We have logged your system brief and will reach out within 24 hours to align on scope and next steps.
+                <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "1rem", color: "#4B5563", lineHeight: 1.7, maxWidth: "28rem", margin: 0 }}>
+                  Thank you. We have received your brief and will reply to align on scope and next steps.
                 </p>
               </div>
             ) : (
@@ -389,8 +391,8 @@ export default function ContactPage() {
                 {formError && (
                   <div style={{
                     padding: "0.875rem 1rem",
-                    border: "1px solid rgba(239,68,68,0.4)",
-                    color: "#EF4444",
+                    border: "1px solid rgba(180,35,24,0.35)",
+                    color: "#B42318",
                     fontFamily: "'Inter', sans-serif",
                     fontSize: "0.8125rem",
                     marginBottom: "2rem",
@@ -404,12 +406,12 @@ export default function ContactPage() {
                   <label htmlFor="intake-name" style={{
                     display: "block", fontFamily: "'Inter', sans-serif",
                     fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em",
-                    textTransform: "uppercase", color: "#6b6b78", marginBottom: "0.5rem",
+                    textTransform: "uppercase", color: "#667085", marginBottom: "0.5rem",
                   }}>
-                    Name / Company <span style={{ color: "#EF4444" }}>*</span>
+                    Name / Company <span style={{ color: "#B42318" }}>*</span>
                   </label>
                   {touched.name && validate("name", name) && (
-                    <span style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.75rem", color: "#EF4444", display: "block", marginBottom: "0.25rem" }}>
+                    <span style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.75rem", color: "#B42318", display: "block", marginBottom: "0.25rem" }}>
                       {validate("name", name)}
                     </span>
                   )}
@@ -431,12 +433,12 @@ export default function ContactPage() {
                   <label htmlFor="intake-email" style={{
                     display: "block", fontFamily: "'Inter', sans-serif",
                     fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em",
-                    textTransform: "uppercase", color: "#6b6b78", marginBottom: "0.5rem",
+                    textTransform: "uppercase", color: "#667085", marginBottom: "0.5rem",
                   }}>
-                    Email Address <span style={{ color: "#EF4444" }}>*</span>
+                    Email Address <span style={{ color: "#B42318" }}>*</span>
                   </label>
                   {touched.email && validate("email", email) && (
-                    <span style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.75rem", color: "#EF4444", display: "block", marginBottom: "0.25rem" }}>
+                    <span style={{ fontFamily: "'Inter', sans-serif", fontSize: "0.75rem", color: "#B42318", display: "block", marginBottom: "0.25rem" }}>
                       {validate("email", email)}
                     </span>
                   )}
@@ -458,9 +460,9 @@ export default function ContactPage() {
                   <label style={{
                     display: "block", fontFamily: "'Inter', sans-serif",
                     fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em",
-                    textTransform: "uppercase", color: "#6b6b78", marginBottom: "1.25rem",
+                    textTransform: "uppercase", color: "#667085", marginBottom: "1.25rem",
                   }}>
-                    What do you need us to handle? <span style={{ textTransform: "none", letterSpacing: "0", fontWeight: 500, color: "#6b6b78" }}>(optional)</span>
+                    What do you need us to handle? <span style={{ textTransform: "none", letterSpacing: "0", fontWeight: 500, color: "#667085" }}>(optional)</span>
                   </label>
                   <div style={{
                     display: "grid",
@@ -476,11 +478,11 @@ export default function ContactPage() {
                             alignItems: "center",
                             gap: "0.75rem",
                             padding: "0.875rem 0",
-                            borderBottom: "1px solid #2A2A36",
+                            borderBottom: "1px solid #E3E6EA",
                             cursor: "pointer",
                             fontFamily: "'Inter', sans-serif",
                             fontSize: "0.875rem",
-                            color: checked ? "#F7F7FA" : "#A5A5B3",
+                            color: checked ? "#101418" : "#4B5563",
                             transition: "color 0.2s",
                             userSelect: "none",
                           }}
@@ -496,16 +498,16 @@ export default function ContactPage() {
                             width: "1.125rem",
                             height: "1.125rem",
                             borderRadius: "0.25rem",
-                            border: `1px solid ${checked ? "#6F5BEA" : "#3A3A48"}`,
+                            border: `1px solid ${checked ? "#3B3F8F" : "#C9CED6"}`,
                             display: "flex",
                             alignItems: "center",
                             justifyContent: "center",
                             flexShrink: 0,
                             transition: "border-color 0.2s, background 0.2s",
-                            background: checked ? "#6F5BEA" : "transparent",
+                            background: checked ? "#3B3F8F" : "transparent",
                           }}>
                             {checked && (
-                              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#F7F7FA" strokeWidth="3">
+                              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#101418" strokeWidth="3">
                                 <polyline points="20 6 9 17 4 12" />
                               </svg>
                             )}
@@ -522,9 +524,9 @@ export default function ContactPage() {
                   <label htmlFor="intake-description" style={{
                     display: "block", fontFamily: "'Inter', sans-serif",
                     fontSize: "0.625rem", fontWeight: 700, letterSpacing: "0.18em",
-                    textTransform: "uppercase", color: "#6b6b78", marginBottom: "0.5rem",
+                    textTransform: "uppercase", color: "#667085", marginBottom: "0.5rem",
                   }}>
-                    Project Scope, Timelines &amp; Goals <span style={{ textTransform: "none", letterSpacing: "0", fontWeight: 500, color: "#6b6b78" }}>(optional)</span>
+                    Project Scope, Timelines &amp; Goals <span style={{ textTransform: "none", letterSpacing: "0", fontWeight: 500, color: "#667085" }}>(optional)</span>
                   </label>
                   <textarea
                     id="intake-description"
@@ -537,7 +539,7 @@ export default function ContactPage() {
                     onBlur={() => setFocused(null)}
                     style={{
                       ...fieldBase,
-                      borderBottomColor: focused === "description" ? "#F7F7FA" : "#2A2A36",
+                      borderBottomColor: focused === "description" ? "#101418" : "#E3E6EA",
                       resize: "vertical",
                       opacity: sending ? 0.5 : 1,
                       minHeight: "8rem",

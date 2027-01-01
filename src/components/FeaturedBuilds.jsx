@@ -1,156 +1,21 @@
-import { useState } from "react";
-import { SectionHeader } from "./shared";
-
+import { SectionHeader, Btn } from "./shared";
+import { PROJECTS } from "../siteData";
+export function ProjectCard({ t, project }) {
+  return <article className="project-card" style={{background:t.bg,border:`1px solid ${t.border}`,padding:"2rem",display:"flex",flexDirection:"column",gap:"1rem",minHeight:"100%"}}>
+    <div><p style={{color:t.purpleText,fontFamily:"'Inter',sans-serif",fontSize:"0.75rem",fontWeight:700,letterSpacing:"0.12em",textTransform:"uppercase",margin:"0 0 0.75rem"}}>{project.label}</p>
+    <h3 style={{fontFamily:"'Sora',sans-serif",fontSize:"1.75rem",color:t.text,margin:0}}>{project.title}</h3>
+    <p style={{color:t.textDim,fontFamily:"'Inter',sans-serif",fontSize:"0.875rem",margin:"0.35rem 0 0"}}>{project.year}</p></div>
+    <p style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.7,margin:0}}>{project.summary}</p>
+    <ul style={{color:t.textSub,fontFamily:"'Inter',sans-serif",lineHeight:1.6,margin:0,paddingLeft:"1.15rem"}}>{project.proof.map(item=><li key={item}>{item}</li>)}</ul>
+    {project.note && <p style={{color:t.textDim,fontFamily:"'Inter',sans-serif",fontSize:"0.875rem",lineHeight:1.6,margin:0}}>{project.note}</p>}
+    {project.href && <div style={{marginTop:"auto",paddingTop:"0.5rem"}}><Btn t={t} href={project.href} small>{project.action}</Btn></div>}
+  </article>;
+}
 export default function FeaturedBuilds({ t, setPage }) {
-  const [hoveredCard, setHoveredCard] = useState(null);
-
-  const builds = [
-    {
-      id: "axiom-core",
-      title: "Axiom Core",
-      subtitle: "A decentralized state registry system built with FastAPI.",
-      role: "System Architecture & API",
-      layoutClass: "project-card-wide",
-      shapeClass: "project-leaf-shape",
-      bgAsset: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
-    },
-    {
-      id: "trackskill",
-      title: "TrackSkill",
-      subtitle: "A technical project management and skill tracking platform.",
-      role: "Frontend & UI Design",
-      layoutClass: "project-card-tall",
-      shapeClass: "project-sharp-shape",
-      bgAsset: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-    }
-  ];
-
-  return (
-    <section id="work-preview" style={{ background: t.bgRaised, borderTop: `1px solid ${t.border}`, padding: "var(--fluid-section) 0" }}>
-      <div style={{ maxWidth: "80rem", margin: "0 auto", padding: "0 clamp(1.25rem, 4vw, 2.5rem)" }}>
-        <SectionHeader
-          t={t}
-          align="left"
-          label="Featured Builds"
-          title="Digital solutions we have designed and launched."
-          subtitle="Explore some of our key corporate applications built to solve complex organizational challenges."
-        />
-        
-        <div className="project-bento-grid" style={{ marginTop: "3rem" }}>
-          {builds.map((build) => {
-            const isHovered = hoveredCard === build.id;
-            return (
-              <div
-                key={build.id}
-                onMouseEnter={() => setHoveredCard(build.id)}
-                onMouseLeave={() => setHoveredCard(null)}
-                onClick={() => setPage("portfolio")}
-                className={`scroll-fade ${build.layoutClass}`}
-                style={{
-                  background: t.bg,
-                  border: `1px solid ${isHovered ? t.purple : t.border}`,
-                  overflow: "hidden",
-                  position: "relative",
-                  cursor: "pointer",
-                  transition: "all 0.3s cubic-bezier(0.16, 1, 0.3, 1)",
-                  transform: isHovered ? "scale(1.015)" : "scale(1)",
-                  boxShadow: isHovered ? "0 12px 36px rgba(0, 0, 0, 0.12)" : "none",
-                  display: "flex",
-                  flexDirection: "column",
-                  minHeight: "24rem"
-                }}
-              >
-                {/* Background image overlay */}
-                <div style={{ position: "absolute", inset: 0, overflow: "hidden", background: "#000" }}>
-                  <img
-                    src={build.bgAsset}
-                    alt={build.title}
-                    style={{
-                      width: "100%",
-                      height: "100%",
-                      objectFit: "cover",
-                      opacity: isHovered ? 0.35 : 0.25,
-                      transition: "transform 0.5s ease, opacity 0.5s ease",
-                      transform: isHovered ? "scale(1.06)" : "scale(1)",
-                    }}
-                  />
-                </div>
-
-                {/* Content Overlay */}
-                <div
-                  className={build.shapeClass}
-                  style={{
-                    position: "relative",
-                    zIndex: 2,
-                    flex: 1,
-                    display: "flex",
-                    flexDirection: "column",
-                    justifyContent: "space-between",
-                    padding: "2.5rem 2rem",
-                    background: "rgba(0,0,0,0.1)",
-                    borderRadius: "inherit"
-                  }}
-                >
-                  <div>
-                    <span style={{
-                      fontSize: "0.625rem",
-                      fontWeight: 700,
-                      letterSpacing: "0.18em",
-                      textTransform: "uppercase",
-                      color: t.purple,
-                      fontFamily: "'Inter', sans-serif"
-                    }}>
-                      {build.role}
-                    </span>
-                    <h3 style={{
-                      fontFamily: "'Sora', sans-serif",
-                      fontSize: "2rem",
-                      fontWeight: 700,
-                      color: "#fff",
-                      marginTop: "0.5rem",
-                      marginBottom: "0.5rem",
-                      letterSpacing: "-0.03em"
-                    }}>
-                      {build.title}
-                    </h3>
-                    <p style={{
-                      fontFamily: "'Inter', sans-serif",
-                      fontSize: "0.9375rem",
-                      color: "rgba(255,255,255,0.75)",
-                      lineHeight: 1.6,
-                      maxWidth: "28rem",
-                      margin: 0
-                    }}>
-                      {build.subtitle}
-                    </p>
-                  </div>
-
-                  <div style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "0.5rem",
-                    fontSize: "0.8125rem",
-                    fontWeight: 600,
-                    letterSpacing: "0.06em",
-                    textTransform: "uppercase",
-                    color: t.purple,
-                    fontFamily: "'Inter', sans-serif",
-                    opacity: isHovered ? 1 : 0,
-                    transform: isHovered ? "translateY(0)" : "translateY(4px)",
-                    transition: "opacity 0.25s ease, transform 0.25s ease"
-                  }}>
-                    View Case Study
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                      <line x1="5" y1="12" x2="19" y2="12" />
-                      <polyline points="12 5 19 12 12 19" />
-                    </svg>
-                  </div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </div>
-    </section>
-  );
+  return <section id="work-preview" style={{background:t.bgRaised,borderTop:`1px solid ${t.border}`,padding:"var(--fluid-section) 0"}}>
+    <div style={{maxWidth:"80rem",margin:"0 auto",padding:"0 clamp(1.25rem,4vw,2.5rem)"}}>
+      <SectionHeader t={t} label="Recent work" title="Real systems, shown with honest status." subtitle="Live demos use fake data. Open source and engineering builds are labelled clearly, with limits stated before you click." />
+      <div className="project-grid">{PROJECTS.slice(0,3).map(project=><ProjectCard key={project.id} t={t} project={project} />)}</div>
+      <div style={{marginTop:"2rem"}}><Btn t={t} onClick={() => setPage("portfolio")}>See all projects</Btn></div>
+    </div></section>;
 }
